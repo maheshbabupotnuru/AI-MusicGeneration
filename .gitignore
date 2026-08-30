@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+
+# Large dataset
+dataset/
+
+# Generated training test data
+output/X_test.npy
+output/y_test.npy
+output/notes_test.pkl
+output/note_mapping.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
